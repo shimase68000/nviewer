@@ -2,7 +2,7 @@
 
 English | [日本語](manual.ja.md)
 
-For: NViewer version 0.20
+For: NViewer version 0.21
 
 See the [README](../README.md) for download and start, and the [Quick guide](quickstart.md) for basic operations.
 
@@ -103,6 +103,19 @@ When a view state file is opened, the saved zoom, position and orientation are u
 - At the end of the order, it goes no further.
 - Images that cannot be read are skipped.
 - The setting "Swap previous/next on T1 and T3" swaps the actions of T1 / T3.
+
+### Tree navigation (F10)
+
+F10 turns tree navigation ON / OFF. When it is ON, T1 / T3 also go through the images in subfolders and archives.
+
+- The starting folder is the folder of the image shown when it was turned ON (for an image in an archive, the folder that contains the archive). When an image is opened while it is ON, the folder of that image becomes the starting folder. When a folder is opened, that folder becomes the starting folder.
+- Navigation goes down from the starting folder. It does not go to folders above the starting folder.
+- The order is the same as in Explorer (folders first, then files, each in file name order (ascending)). For an archive, the images in it are shown in order.
+- When T1 goes back into a folder or archive, the last image in it is shown.
+- Folders and archives with no images are skipped. Hidden folders, system folders, symbolic links and junctions are not entered.
+- The position display, SHIFT+T1/T3, PAGEUP/PAGEDOWN, HOME/END and prefetch work only within the folder (or archive) of the current image.
+- When a folder is opened while it is ON, the first image in tree navigation order is shown (even if the folder itself contains no images).
+- The ON / OFF state is saved in the settings file (`settings.json`) and carried over to the next start.
 
 ## Rotate and flip
 
@@ -226,10 +239,11 @@ Press F3 while locked with F1 to enter mouse navigation mode, where mouse clicks
 | F5 | Reload (SHIFT+F5 restarts NViewer and reloads) | — |
 | F8 | See-through display of transparent areas ON / OFF | ON |
 | F9 | Fill the backdrop (outside the window) with a single color ON / OFF | OFF |
+| F10 | Tree navigation ON / OFF (see "Tree navigation (F10)") | OFF |
 | F11 | Show / hide the status window | Hidden |
 | F12 | Always on top ON / OFF | OFF |
 
-The ON / OFF states of F4 / F8 / F9 / F11 / F12 are saved in the settings file (`settings.json`) and carried over to the next start.
+The ON / OFF states of F4 / F8 / F9 / F10 / F11 / F12 are saved in the settings file (`settings.json`) and carried over to the next start.
 
 ## See-through display
 
@@ -278,11 +292,11 @@ F12 keeps the window on top.
 
 ### Info panel (right SHIFT)
 
-While the right SHIFT is held down, image information is shown at the lower right of the monitor showing the image.
+While the right SHIFT is held down, image information is shown at the lower right of the monitor showing the image. Above the information, a function key guide (what F1–F12 do) is shown. Keys that turn a feature ON / OFF change color while the feature is ON.
 
 | Contents |
 | --- |
-| State (ON TOP, Height locked / Width locked, Height fit / Width fit, Mouse nav, Frame, See-through, Backdrop: ON / OFF) and memory used |
+| State (ON TOP, Height locked / Width locked, Height fit / Width fit, Mouse nav, Tree nav, Frame, See-through, Backdrop: ON / OFF) and memory used |
 | File name, folder (for an image in an archive, the archive and the path in the archive), view state file name |
 | Size and modified time, position in the folder or archive |
 | Image format, pixel size, pixel format, resolution (dpi), number of frames (when one file contains several images, such as an animated GIF) |
@@ -296,7 +310,7 @@ While the right SHIFT is held down, image information is shown at the lower righ
 
 ### Status window (F11)
 
-Shows the same contents as the info panel in a separate status window.
+Shows the same contents as the info panel (except the function key guide) in a separate status window.
 
 - Move it by mouse drag.
 - + / - while holding CTRL, or CTRL+mouse wheel, changes the text size.
@@ -428,6 +442,7 @@ Set from the right-click menu.
 | Restart and reload | SHIFT+F5 | Restart and reload | — |
 | Lock the fit to the screen width | F1 | Lock / unlock | — |
 | Mouse navigation mode | F3 | Mouse navigation mode | — |
+| Navigate into subfolders and archives | F10 | See "Tree navigation (F10)" | OFF |
 | Always on top | F12 | Always on top | OFF |
 | See-through transparent areas | F8 | See-through display | ON |
 | Transparent area color (when transparency is OFF)... (#…) | — | Color of transparent areas when the see-through display is OFF. The value in parentheses is the current color | #000000 |

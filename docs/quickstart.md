@@ -2,7 +2,7 @@
 
 English | [日本語](quickstart.ja.md)
 
-For: NViewer version 0.20
+For: NViewer version 0.21
 
 See the [README](../README.md) for download and start, and the [Manual (detailed)](manual.md) for all operations.
 
@@ -43,6 +43,7 @@ At start, a gray initial screen appears. Open an image in one of these ways.
 - For an image in a folder, the images in the same folder are used. For an image in an archive, the images in the same archive are used.
 - The order is the same as file name order (ascending) in Explorer.
 - The new image is shown at the center of the window before the change. When the setting "Return to the screen center when navigating with T1/T3" is on, it is shown at the center of the screen.
+- When tree navigation is turned on with F10, T1 / T3 also go through the images in subfolders and archives (see "Tree navigation (F10)" in the [Manual](manual.md)).
 
 ## Rotate and flip
 
@@ -104,6 +105,7 @@ The window and the image inside it can be moved separately.
 | F5 | Reload |
 | F8 | See-through display of transparent areas ON / OFF |
 | F9 | Fill the backdrop (outside the window) with a single color ON / OFF |
+| F10 | Tree navigation ON / OFF (see "View the previous and next image files") |
 | F11 | Show / hide the status window |
 | F12 | Always on top ON / OFF |
 
@@ -114,7 +116,7 @@ The window and the image inside it can be moved separately.
 | CTRL+C | Copy the current image |
 | CTRL+SHIFT+S | Save the image (PNG, JPEG, original file as is) |
 | I | File info |
-| Right SHIFT (while held down) | Show image information |
+| Right SHIFT (while held down) | Show image information and the function key guide |
 | CTRL+T2 | Show in Explorer |
 
 ## Right-click menu
