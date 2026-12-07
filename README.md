@@ -4,7 +4,7 @@ English | [日本語](README.ja.md)
 
 A frameless image viewer for Windows.
 
-Version: 0.20 (pre-release)
+Version: 0.21 (pre-release)
 
 ## Overview
 
@@ -33,6 +33,7 @@ Version: 0.20 (pre-release)
 
 - Open: Open dialog (CTRL+O), drop, paste (CTRL+V), command-line argument
 - Navigation: previous / next, 10, 20 and 50 images, first, last
+- Tree navigation (F10): T1 / T3 also go through the images in subfolders and archives
 - Archives: zip, rar (RAR4 and RAR5), 7z. Nested archives are supported
 - Clipboard: copy (CTRL+C) and paste (CTRL+V) images
 - Save image (CTRL+SHIFT+S): PNG, JPEG, or the original file as is (no re-encoding)
@@ -50,7 +51,7 @@ Version: 0.20 (pre-release)
 
 ### Information
 
-- Info panel (while the right SHIFT is held down)
+- Info panel (while the right SHIFT is held down; also shows a function key guide)
 - Status window (F11)
 - File info (I)
 
